@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anatomie 1 — Komplett Tekrar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #1a1a1a;
+    background: #fafaf7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 820px; margin: 0 auto; }
+
+  h1 {
+    font-size: 2em;
+    text-align: center;
+    color: #1a1a1a;
+    border-bottom: 3px solid #1a1a1a;
+    padding-bottom: 16px;
+    margin-bottom: 10px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 0.95em;
+    margin-bottom: 50px;
+    font-style: italic;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    color: #fff;
+    background: #2c2c2c;
+    padding: 12px 20px;
+    margin-top: 60px;
+    margin-bottom: 24px;
+    border-radius: 4px;
+  }
+  h3 {
+    font-size: 1.2em;
+    color: #1a1a1a;
+    border-left: 4px solid #2c2c2c;
+    padding-left: 12px;
+    margin-top: 32px;
+    margin-bottom: 14px;
+  }
+  h4 {
+    font-size: 1em;
+    color: #444;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.85em;
+  }
+
+  .tr { color: #c0580a; font-style: italic; }
+
+  p { margin-bottom: 10px; }
+
+  .muscle-block {
+    background: #fff;
+    border: 1px solid #e0e0d8;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+  }
+  .muscle-name {
+    font-size: 1.05em;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eee;
+  }
+  .row { display: flex; gap: 10px; margin-bottom: 5px; }
+  .label {
+    font-weight: bold;
+    color: #555;
+    min-width: 110px;
+    font-size: 0.88em;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding-top: 1px;
+  }
+  .val { color: #1a1a1a; }
+
+  .lig-block {
+    background: #fff;
+    border-left: 3px solid #8a6a3a;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    border-radius: 0 4px 4px 0;
+  }
+  .lig-name { font-weight: bold; color: #1a1a1a; margin-bottom: 6px; }
+
+  .note {
+    background: #fff8ee;
+    border: 1px solid #f0d090;
+    border-radius: 4px;
+    padding: 10px 14px;
+    font-size: 0.9em;
+    margin-top: 10px;
+    color: #555;
+  }
+
+  .toc {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-bottom: 50px;
+  }
+  .toc h2 { font-size: 1em; background: none; color: #1a1a1a; margin: 0 0 12px 0; padding: 0; font-style: italic; }
+  .toc ol { padding-left: 20px; }
+  .toc li { margin-bottom: 4px; }
+  .toc a { color: #2c2c2c; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+
+  hr { border: none; border-top: 1px solid #ddd; margin: 30px 0; }
+
+  ul { padding-left: 22px; }
+  ul li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Anatomie 1 — Komplett Tekrar</h1>
+<p class="subtitle">Physiotherapie Ausbildung · Woche 1–10 · <span class="tr">Türkçe açıklamalar turuncu</span></p>
+
+<div class="toc">
+  <h2>İçindekiler</h2>
+  <ol>
+    <li><a href="#w1">Woche 1 — Wirbelsäule</a></li>
+    <li><a href="#w3a">Woche 3 — Bandapparat der Wirbelsäule</a></li>
+    <li><a href="#w3b">Woche 3 — Os Sacrum</a></li>
+    <li><a href="#w4a">Woche 4 — Becken (Pelvis)</a></li>
+    <li><a href="#w4b">Woche 4 — Bandapparat des Beckens</a></li>
+    <li><a href="#w5">Woche 5 — Femur</a></li>
+    <li><a href="#w6">Woche 6 — Os Coxae &amp; Hüftgelenk</a></li>
+    <li><a href="#w7a">Woche 7 — Kniegelenk</a></li>
+    <li><a href="#w7b">Woche 7 — Unterschenkel &amp; Sprunggelenke</a></li>
+    <li><a href="#w7c">Woche 7 — Fuß: Ligamente</a></li>
+    <li><a href="#w8a">Woche 8 — Extensoren (Unterschenkel)</a></li>
+    <li><a href="#w8b">Woche 8 — Fibulares</a></li>
+    <li><a href="#w8c">Woche 8 — Flexoren (Unterschenkel)</a></li>
+    <li><a href="#w8d">Woche 8 — Knieregion</a></li>
+    <li><a href="#w8e">Woche 8 — Adduktoren &amp; Hüfte</a></li>
+    <li><a href="#w8f">Woche 8 — Gesäßmuskulatur</a></li>
+    <li><a href="#w8g">Woche 8 — Innere Hüftmuskulatur</a></li>
+    <li><a href="#w8h">Woche 8 — Bauch- &amp; Rumpfmuskulatur</a></li>
+    <li><a href="#w8i">Woche 8 — Thoraxbedeckende Muskulatur</a></li>
+    <li><a href="#w10">Woche 10 — Thorax &amp; Rippen</a></li>
+  </ol>
+</div>
+
+<!-- ======================== WOCHE 1 ======================== -->
+<h2 id="w1">Woche 1 — Wirbelsäule <span style="font-weight:300;font-size:0.8em">(Columna vertebralis)</span></h2>
+
+<h3>Allgemeiner Aufbau <span class="tr">(Genel yapı)</span></h3>
+<p>Die Wirbelsäule <span class="tr">(omurga)</span> besteht aus 33–34 Wirbeln <span class="tr">(vertebra)</span> und wird in 5 Abschnitte eingeteilt:</p>
+<ul>
+  <li><b>HWS</b> — Pars cervicalis <span class="tr">(boyun bölgesi)</span>: C1–C7</li>
+  <li><b>BWS</b> — Pars thoracica <span class="tr">(göğüs bölgesi)</span>: T1–T12</li>
+  <li><b>LWS</b> — Pars lumbalis <span class="tr">(bel bölgesi)</span>: L1–L5</li>
+  <li><b>Sacrum</b> — Os sacrum <span class="tr">(kuyruk sokumu kemiği / kreuzbein)</span>: 5 verwachsene Wirbel</li>
+  <li><b>Coccyx</b> — Os coccygis <span class="tr">(kuyruk kemiği)</span>: 3–5 Wirbel</li>
+</ul>
+
+<h3>Aufbau eines Wirbels <span class="tr">(Bir vertebranın yapısı)</span></h3>
+<ul>
+  <li><b>Corpus vertebrae</b> <span class="tr">(vertebra gövdesi)</span> — trägt Gewicht <span class="tr">(ağırlık taşır)</span></li>
+  <li><b>Arcus vertebrae</b> <span class="tr">(vertebra kemeri)</span> — Pediculus + Lamina</li>
+  <li><b>Foramen vertebrale</b> <span class="tr">(vertebra deliği)</span> → bildet den Canalis vertebralis <span class="tr">(omurilik kanalı)</span></li>
+  <li><b>Processus spinosus</b> <span class="tr">(dikensi çıkıntı)</span> — dorsal, Muskelansatz <span class="tr">(kas tutunma yeri)</span></li>
+  <li><b>Processus transversus</b> <span class="tr">(enine çıkıntı)</span> — lateral, Muskel- und Bandansatz</li>
+  <li><b>Processus articulares superiores/inferiores</b> <span class="tr">(üst/alt eklem çıkıntıları)</span> — Facettengelenke <span class="tr">(faset eklemleri)</span></li>
+</ul>
+
+<h3>Krümmungen <span class="tr">(Eğrilikler)</span></h3>
+<ul>
+  <li><b>Lordose</b> <span class="tr">(lordoz — öne eğim)</span>: HWS + LWS → nach ventral konvex</li>
+  <li><b>Kyphose</b> <span class="tr">(kifoz — arkaya eğim)</span>: BWS + Sacrum → nach dorsal konvex</li>
+</ul>
+
+<h3>Atlas (C1) &amp; Axis (C2)</h3>
+<ul>
+  <li><b>Atlas</b>: kein Corpus, nur zwei Bogenmassen; trägt den Schädel <span class="tr">(kafatası)</span></li>
+  <li><b>Axis</b>: besitzt Dens axis <span class="tr">(diş çıkıntısı)</span> → Drehpunkt für Kopfrotation <span class="tr">(kafa rotasyonu için pivot nokta)</span></li>
+  <li>Articulatio atlantooccipitalis <span class="tr">(atlas-kafatası eklemi)</span> → Nicken <span class="tr">(başı öne eğme)</span></li>
+  <li>Articulatio atlantoaxialis <span class="tr">(atlas-axis eklemi)</span> → Rotation <span class="tr">(rotasyon)</span></li>
+</ul>
+
+<h3>Discus intervertebralis <span class="tr">(Bandscheibe — omurlar arası disk)</span></h3>
+<ul>
+  <li><b>Nucleus pulposus</b> <span class="tr">(iç çekirdek — galertartig / jöle kıvamında)</span> → Druckabsorption <span class="tr">(baskı emilimi)</span></li>
+  <li><b>Anulus fibrosus</b> <span class="tr">(dış halka — fibröz halka)</span> → Stabilisation</li>
+  <li>Kein Discus zwischen Atlas–Axis und Sacrum–Coccyx</li>
+</ul>
+
+<!-- ======================== WOCHE 3A ======================== -->
+<h2 id="w3a">Woche 3 — Bandapparat der Wirbelsäule <span style="font-weight:300;font-size:0.8em">(Wirbelsäule bağları)</span></h2>
+
+<div class="lig-block">
+  <div class="lig-name">1. Lig. longitudinale anterius <span class="tr">(ön uzunlamasına bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os coccygis → Os occipitale — verläuft ventral entlang der gesamten Wirbelsäule <span class="tr">(tüm omurga boyunca önde uzanır)</span>; verwächst mit Wirbelkörpern</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt die Extension <span class="tr">(geriye uzanmayı sınırlar)</span>, stabilisiert die WS</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">2. Lig. longitudinale posterius <span class="tr">(arka uzunlamasına bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os sacrum → Os occipitale — schmales Band im Rückenmarkkanal <span class="tr">(omurilik kanalında dar bir bağ)</span>; verwächst mit den Disci</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt die Ventralflexion <span class="tr">(öne eğilmeyi sınırlar)</span>, verhindert Bandscheibenhernie <span class="tr">(disk hernisini önler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">3. Ligg. interspinalia <span class="tr">(dikenler arası bağlar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Zwischen benachbarten Processus spinosi <span class="tr">(komşu dikensi çıkıntılar arasında)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmen Flexion und Rotation <span class="tr">(fleksiyonu ve rotasyonu sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">4. Lig. supraspinale <span class="tr">(üst dikensi bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Über die Spitzen der Processus spinosi <span class="tr">(dikensi çıkıntıların tepeleri üzerinden)</span> — C7 bis Sacrum</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Flexion <span class="tr">(fleksiyonu sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">5. Ligg. flava <span class="tr">(sarı bağlar — elastik)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Zwischen benachbarten Laminae <span class="tr">(laminar arasında)</span>; bildet dorsale Wand des Wirbelkanals <span class="tr">(kanal arka duvarı)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Elastisch — unterstützt Aufrichtung aus Flexion <span class="tr">(fleksiyondan dönüşü destekler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">6. Ligg. intertransversaria <span class="tr">(enine çıkıntılar arası bağlar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Zwischen benachbarten Processus transversi <span class="tr">(komşu enine çıkıntılar arasında)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmen Lateralflexion <span class="tr">(yan eğilmeyi sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">7. Lig. nuchae <span class="tr">(ense bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Protuberantia occipitalis externa → C7 — spezialisiertes Supraspinale der HWS <span class="tr">(HWS'ye özel supraspinal bağ)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hält den Kopf aufrecht <span class="tr">(başı dik tutar)</span>, hemmt Flexion</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">8. Lig. transversum atlantis <span class="tr">(atlas enine bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Quer durch den Atlas-Ring hinter dem Dens axis <span class="tr">(dens axis'in arkasında yatay)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hält Dens axis in Position <span class="tr">(dens axis'i yerinde tutar)</span>, verhindert Rückenmarksverletzung <span class="tr">(omurilik yaralanmasını önler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">9. Ligg. alaria <span class="tr">(kanat bağları)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Seitlich vom Dens axis → Condyli occipitales <span class="tr">(dens axis'ten kondillere)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Begrenzen übermäßige Rotation <span class="tr">(aşırı rotasyonu sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">10. Lig. apicis dentis <span class="tr">(diş ucu bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Apex des Dens → Clivus / Os occipitale</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Rudimentär, hält die Spitze des Dens <span class="tr">(dens ucunu sabit tutar)</span></span></div>
+</div>
+
+<!-- ======================== WOCHE 3B ======================== -->
+<h2 id="w3b">Woche 3 — Os Sacrum <span style="font-weight:300;font-size:0.8em">(Kreuzbein / Kuyruk sokumu)</span></h2>
+
+<p>Das Sacrum entsteht durch Verwachsung von 5 Sakralwirbeln <span class="tr">(5 sakral vertebranın kaynaşmasıyla oluşur)</span>. Es bildet das dorsale Becken <span class="tr">(pelvisin arka duvarı)</span>.</p>
+
+<h3>Wichtige Strukturen <span class="tr">(Önemli yapılar)</span></h3>
+<ul>
+  <li><b>Basis ossis sacri</b> <span class="tr">(sacrum tabanı)</span> — kranial, verbindet mit L5</li>
+  <li><b>Apex ossis sacri</b> <span class="tr">(sacrum tepesi)</span> — kaudal, verbindet mit Coccyx</li>
+  <li><b>Canalis sacralis</b> <span class="tr">(sakral kanal)</span> — Fortsetzung des Wirbelkanals <span class="tr">(omurilik kanalının devamı)</span></li>
+  <li><b>Hiatus sacralis</b> <span class="tr">(sakral hiatus — kanalın açık alt ucu)</span> — kaudale Öffnung des Kanals; klinisch wichtig für Sakralanästhesie <span class="tr">(sakral anestezi için önemli)</span></li>
+  <li><b>Facies dorsalis</b> <span class="tr">(arka yüz)</span> — mit Cristae sacrales <span class="tr">(sakral tepecikler)</span></li>
+  <li><b>Facies pelvica / pelvina</b> <span class="tr">(pelvis yüzü — iç yüz)</span> — mit Foramina sacralia pelvina <span class="tr">(sinir çıkış delikleri)</span></li>
+  <li><b>Facies auricularis</b> <span class="tr">(kulak şeklinde yüz)</span> — Gelenkfläche für das ISG <span class="tr">(ISG eklem yüzeyi)</span></li>
+  <li><b>Proc. articularis superior</b> <span class="tr">(üst eklem çıkıntısı)</span> — verbindet mit L5</li>
+</ul>
+
+<!-- ======================== WOCHE 4A ======================== -->
+<h2 id="w4a">Woche 4 — Becken <span style="font-weight:300;font-size:0.8em">(Pelvis)</span></h2>
+
+<h3>Os coxae — Hüftbein <span class="tr">(kalça kemiği)</span></h3>
+<p>Besteht aus 3 verwachsenen Knochen <span class="tr">(3 kemiğin birleşmesiyle oluşur)</span>:</p>
+<ul>
+  <li><b>Os ilium</b> — Darmbein <span class="tr">(yelpaze şeklinde üst kısım)</span></li>
+  <li><b>Os ischium</b> — Sitzbein <span class="tr">(oturma kemiği)</span></li>
+  <li><b>Os pubis</b> — Schambein <span class="tr">(kasık kemiği)</span></li>
+</ul>
+<p>Alle drei treffen im <b>Acetabulum</b> <span class="tr">(kalça yuvası)</span> zusammen.</p>
+
+<h3>Wichtige Landmarken <span class="tr">(Önemli kemik noktaları)</span></h3>
+<ul>
+  <li><b>Crista iliaca</b> <span class="tr">(darmbein krestası — belin yanı)</span> — palpabel <span class="tr">(elle hissedilebilir)</span></li>
+  <li><b>SIAS</b> — Spina iliaca anterior superior <span class="tr">(ön üst darmbein dikeni)</span></li>
+  <li><b>SIAI</b> — Spina iliaca anterior inferior <span class="tr">(ön alt darmbein dikeni)</span></li>
+  <li><b>SIPS</b> — Spina iliaca posterior superior <span class="tr">(arka üst darmbein dikeni)</span></li>
+  <li><b>Tuber ischiadicum</b> <span class="tr">(oturma yumrusu)</span> — Sitzbeinhöcker, Muskelursprung</li>
+  <li><b>Spina ischiadica</b> <span class="tr">(oturma dikeni)</span></li>
+  <li><b>Tuberculum pubicum</b> <span class="tr">(kasık yumrusu)</span></li>
+</ul>
+
+<h3>Acetabulum <span class="tr">(Kalça yuvası)</span></h3>
+<ul>
+  <li><b>Facies lunata</b> <span class="tr">(hilal şeklinde eklem yüzeyi)</span> — eigentliche Gelenkfläche <span class="tr">(asıl eklem yüzeyi)</span></li>
+  <li><b>Fossa acetabuli</b> <span class="tr">(acetabulum çukuru)</span> — nicht knorpelbedeckt <span class="tr">(kıkırdakla örtülü değil)</span></li>
+  <li><b>Labrum acetabuli</b> <span class="tr">(fibrokıkırdak dudak — yuvayı derinleştirir)</span></li>
+  <li><b>Incisura acetabuli</b> <span class="tr">(acetabulum çentiği)</span></li>
+</ul>
+
+<h3>Pelvis major vs. minor <span class="tr">(Büyük vs. küçük pelvis)</span></h3>
+<ul>
+  <li><b>Pelvis major</b> <span class="tr">(büyük pelvis)</span> — oberhalb der Linea terminalis; Bauchhöhle</li>
+  <li><b>Pelvis minor</b> <span class="tr">(küçük pelvis)</span> — unterhalb; enthält Beckenorgane <span class="tr">(mesane, rektum, uterus)</span></li>
+  <li><b>Apertura pelvis cranialis</b> <span class="tr">(üst pelvis açıklığı)</span> — Linea terminalis</li>
+  <li><b>Apertura pelvis caudalis</b> <span class="tr">(alt pelvis açıklığı)</span> — Beckenboden <span class="tr">(pelvik taban)</span></li>
+</ul>
+
+<h3>Symphysis pubica <span class="tr">(Simfiz — kasık kemiği birleşimi)</span></h3>
+<p>Faserknorpelverbindung <span class="tr">(fibrokıkırdak bağlantısı)</span> zwischen beiden Os pubis. Leicht beweglich <span class="tr">(hafifçe hareketli)</span>, bei Schwangerschaft lockert sie sich <span class="tr">(gebelikte gevşer)</span>.</p>
+
+<h3>Articulatio sacroiliaca — ISG <span class="tr">(Sakroiliak eklem)</span></h3>
+<p>Amphiarthrosis <span class="tr">(sert eklem — az hareketli)</span> zwischen Os sacrum und Os ilium. Stabil durch starken Bandapparat <span class="tr">(güçlü bağ yapısı ile stabilize edilir)</span>.</p>
+
+<!-- ======================== WOCHE 4B ======================== -->
+<h2 id="w4b">Woche 4 — Bandapparat des Beckens <span style="font-weight:300;font-size:0.8em">(Becken bağları)</span></h2>
+
+<div class="lig-block">
+  <div class="lig-name">1. Lig. inguinale <span class="tr">(kasık bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">SIAS → Tuberculum pubicum</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verstärkt vordere Züge der Fascia lata; bildet Lacuna musculorum et vasorum <span class="tr">(kas ve damar geçiş boşlukları)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">2. Ligg. sacroiliaca anteriora <span class="tr">(ön sakroiliak bağlar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">L5 + S1/S2 → Os ilii ventral</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindern das Aufklaffen des ISG <span class="tr">(ISG'nin açılmasını önler)</span>, Stabilisation</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">3. Ligg. sacroiliaca posteriora <span class="tr">(arka sakroiliak bağlar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os sacrum → Tuberositas iliaca (dorsal)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindern Aufklaffen des ISG, Stabilisation</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">4. Ligg. sacroiliaca interossea <span class="tr">(kemikler arası sakroiliak bağlar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Tuberositas ossis sacri ↔ Tuberositas iliaca</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stärkstes Band; verankert Os sacrum; unterstützt Bogenstruktur <span class="tr">(kemerin kemer yapısını destekler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">5. Lig. iliolumbale <span class="tr">(iliolumbal bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Proc. transversus L4+L5 → Crista iliaca</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stabilisiert LWS/Becken-Übergang <span class="tr">(LWS-pelvis geçişini stabilize eder)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">6. Lig. sacrospinale <span class="tr">(sakrospinal bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os sacrum / Os coccygis → Spina ischiadica</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Begrenzt das Foramen ischiadicum majus <span class="tr">(büyük siyatik forameni sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">7. Lig. sacrotuberale <span class="tr">(sakrotuberal bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os sacrum / Os coccygis → Tuber ischiadicum</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Begrenzt das Foramen ischiadicum minus <span class="tr">(küçük siyatik forameni sınırlar)</span>; verhindert Nutation <span class="tr">(sakrum öne devrilmesini önler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">8. Lig. sacrococcygeum anterius <span class="tr">(ön sakrokoksigeal bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os sacrum → Os coccygis (ventral)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verbindet Sacrum und Coccyx ventral <span class="tr">(sakrum ve kuyruk kemiğini önde bağlar)</span></span></div>
+</div>
+
+<!-- ======================== WOCHE 5 ======================== -->
+<h2 id="w5">Woche 5 — Femur <span style="font-weight:300;font-size:0.8em">(Oberschenkelknochen / Uyluk kemiği)</span></h2>
+
+<h3>Proximales Ende <span class="tr">(Proksimal uç)</span></h3>
+<ul>
+  <li><b>Caput femoris</b> <span class="tr">(femur başı)</span> — ⅔ Kugel; mit Fovea capitis <span class="tr">(bağ tutunma çukuru)</span></li>
+  <li><b>Collum femoris</b> <span class="tr">(femur boynu)</span> — verbindet Caput mit Schaft</li>
+  <li><b>CCD-Winkel</b> <span class="tr">(kollodiafizer açı)</span> — Centrum-Collum-Diaphysen-Winkel; normal ca. 126°
+    <ul>
+      <li><b>Coxa valga</b> <span class="tr">(valgus kalça)</span> — Winkel &gt; 135° → Beinlängendifferenz</li>
+      <li><b>Coxa vara</b> <span class="tr">(varus kalça)</span> — Winkel &lt; 115° → Hinken <span class="tr">(topallama)</span></li>
+    </ul>
+  </li>
+  <li><b>Trochanter major</b> <span class="tr">(büyük trokanter)</span> — lateral; Ansatz Gesäßmuskeln <span class="tr">(kalça kasları tutunur)</span></li>
+  <li><b>Trochanter minor</b> <span class="tr">(küçük trokanter)</span> — medial-dorsal; Ansatz M. iliopsoas</li>
+  <li><b>Linea intertrochanterica</b> <span class="tr">(trokantlar arası çizgi)</span> — ventral</li>
+  <li><b>Crista intertrochanterica</b> <span class="tr">(trokantlar arası kresta)</span> — dorsal</li>
+  <li><b>Fossa trochanterica</b> <span class="tr">(trokanterik fossa)</span> — medial am Trochanter major; Ansatz Außenrotatoren</li>
+</ul>
+
+<h3>Corpus femoris <span class="tr">(Femur gövdesi)</span></h3>
+<ul>
+  <li><b>Linea aspera</b> <span class="tr">(kaba çizgi — dorsal)</span> mit Labium mediale + laterale <span class="tr">(iç ve dış dudak)</span></li>
+  <li><b>Facies poplitea</b> <span class="tr">(popliteal yüz)</span> — distal-dorsal, dreieckig</li>
+</ul>
+
+<h3>Distales Ende <span class="tr">(Distal uç)</span></h3>
+<ul>
+  <li><b>Condylus medialis / lateralis femoris</b> <span class="tr">(iç ve dış kondil)</span></li>
+  <li><b>Epicondylus medialis / lateralis</b> <span class="tr">(epikondiller)</span></li>
+  <li><b>Fossa intercondylaris</b> <span class="tr">(kondiller arası çukur)</span> — dorsal, Kreuzbandfossa <span class="tr">(çapraz bağ yeri)</span></li>
+  <li><b>Facies patellaris</b> <span class="tr">(patella yüzeyi)</span> — ventral</li>
+</ul>
+
+<!-- ======================== WOCHE 6 ======================== -->
+<h2 id="w6">Woche 6 — Hüftgelenk <span style="font-weight:300;font-size:0.8em">(Articulatio coxae / Kalça eklemi)</span></h2>
+
+<h3>Gelenktyp <span class="tr">(Eklem tipi)</span></h3>
+<p>Kugelgelenk — Nussgelenk / Enarthrosis <span class="tr">(küre eklem — en geniş hareket açısı)</span>. 3 Freiheitsgrade <span class="tr">(3 hareket ekseni)</span>.</p>
+
+<h3>Gelenkflächen <span class="tr">(Eklem yüzeyleri)</span></h3>
+<ul>
+  <li><b>Caput femoris</b> <span class="tr">(femur başı)</span></li>
+  <li><b>Facies lunata</b> des Acetabulum + Labrum acetabuli <span class="tr">(yuvayı derinleştirir)</span></li>
+</ul>
+
+<h3>Ligamente <span class="tr">(Bağlar)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. iliofemorale <span class="tr">(iliofemoral bağ — Bertini bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">SIAI → Linea intertrochanterica (Y-förmig <span class="tr">Y şeklinde</span>)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stärkstes Band des menschlichen Körpers <span class="tr">(vücudun en güçlü bağı)</span>; hemmt Extension + AR</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. pubofemorale <span class="tr">(pubofemoral bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Ramus superior ossis pubis → Femur</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Abduktion + AR <span class="tr">(abduksiyonu ve dış rotasyonu sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. ischiofemorale <span class="tr">(ischiofemoral bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Os ischium → dorsal Femur</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt IR + Extension <span class="tr">(iç rotasyonu ve ekstansiyonu sınırlar)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. capitis femoris <span class="tr">(femur başı bağı — intraarticular)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Fossa acetabuli → Fovea capitis femoris</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Blutversorgung <span class="tr">(kan beslemesi)</span> des Femurkopfes (A. capitis femoris); geringe mechanische Rolle</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Zona orbicularis <span class="tr">(dairesel bölge)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Ringförmige Kapselanteile um Collum femoris <span class="tr">(femur boynu etrafında halka şeklinde)</span></span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hält Caput in der Pfanne <span class="tr">(femur başını yuvada tutar)</span></span></div>
+</div>
+
+<h3>Bewegungen <span class="tr">(Hareketler)</span></h3>
+<ul>
+  <li>Flexion / Extension <span class="tr">(fleksion / ekstansiyon)</span> — sagittal axis</li>
+  <li>Abduktion / Adduktion <span class="tr">(abduksiyon / adduksiyon)</span> — sagittal plane</li>
+  <li>Innenrotation / Außenrotation <span class="tr">(iç rotasyon / dış rotasyon)</span> — longitudinal axis</li>
+</ul>
+
+<!-- ======================== WOCHE 7A ======================== -->
+<h2 id="w7a">Woche 7 — Kniegelenk <span style="font-weight:300;font-size:0.8em">(Articulatio genus / Diz eklemi)</span></h2>
+
+<h3>Gelenktyp <span class="tr">(Eklem tipi)</span></h3>
+<p>Dreh-Scharniergelenk — Trochoginglymus <span class="tr">(menteşe-rotasyon eklemi)</span>. Größtes Gelenk des Körpers <span class="tr">(vücudun en büyük eklemi)</span>.</p>
+
+<h3>Menisken <span class="tr">(Menisküsler)</span></h3>
+<ul>
+  <li><b>Meniscus medialis</b> <span class="tr">(iç menisküs)</span> — C-förmig, stärker fixiert → häufiger verletzt <span class="tr">(daha sık yaralanır)</span></li>
+  <li><b>Meniscus lateralis</b> <span class="tr">(dış menisküs)</span> — O-förmig, beweglicher <span class="tr">(daha hareketli)</span></li>
+  <li>Funktion: Druckverteilung <span class="tr">(basınç dağılımı)</span>, Stabilisation, Stoßdämpfung <span class="tr">(şok emilimi)</span></li>
+</ul>
+
+<h3>Kreuzbänder <span class="tr">(Çapraz bağlar)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. cruciatum anterius (LCA) <span class="tr">(ön çapraz bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Area intercondylaris anterior tibiae → Condylus lateralis femoris (dorsal)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindert anteriore Schublade <span class="tr">(tibianın öne kaymasını önler)</span>; hemmt Hyperextension + IR</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. cruciatum posterius (LCP) <span class="tr">(arka çapraz bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Area intercondylaris posterior tibiae → Condylus medialis femoris (ventral)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindert posteriore Schublade <span class="tr">(tibianın arkaya kaymasını önler)</span>; stärkstes Kreuzband <span class="tr">(en güçlü çapraz bağ)</span></span></div>
+</div>
+
+<h3>Seitenbänder <span class="tr">(Yan bağlar)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. collaterale mediale (tibiale) <span class="tr">(iç yan bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Epicondylus medialis femoris → Facies medialis tibiae</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindert Valgus <span class="tr">(valgus stresine karşı)</span>; gespannt bei Extension</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. collaterale laterale (fibulare) <span class="tr">(dış yan bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Epicondylus lateralis femoris → Caput fibulae</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Verhindert Varus <span class="tr">(varus stresine karşı)</span>; gespannt bei Extension</span></div>
+</div>
+
+<h3>Weitere Strukturen <span class="tr">(Diğer yapılar)</span></h3>
+<ul>
+  <li><b>Patella</b> <span class="tr">(diz kapağı)</span> — größtes Sesambein <span class="tr">(en büyük susam kemiği)</span>; Kraftübertragung <span class="tr">(kuvvet iletimi)</span></li>
+  <li><b>Lig. patellae</b> <span class="tr">(patella bağı)</span> — Fortsetzung der Quadrizepssehne → Tuberositas tibiae</li>
+  <li><b>Tractus iliotibialis</b> <span class="tr">(IT bandı)</span> — Condylus lateralis tibiae; stabilisiert lateral</li>
+  <li><b>Schlussrotation</b> <span class="tr">(son rotasyon)</span> — bei letzten 5° Extension: Tibia rotiert 5° nach außen <span class="tr">(son 5° ekstansiyonda tibia dışa döner)</span></li>
+</ul>
+
+<!-- ======================== WOCHE 7B ======================== -->
+<h2 id="w7b">Woche 7 — Unterschenkel &amp; Sprunggelenke <span style="font-weight:300;font-size:0.8em">(Bacak & Ayak bileği)</span></h2>
+
+<h3>Tibia <span class="tr">(Kaval kemiği)</span></h3>
+<ul>
+  <li>Condylus medialis / lateralis tibiae</li>
+  <li>Tuberositas tibiae <span class="tr">(M. quadriceps ansatz)</span></li>
+  <li>Facies medialis (palpabel <span class="tr">elle hissedilebilir</span>)</li>
+  <li>Malleolus medialis <span class="tr">(iç topuk)</span></li>
+</ul>
+
+<h3>Fibula <span class="tr">(Kaval kemiği yanındaki ince kemik)</span></h3>
+<ul>
+  <li>Caput fibulae <span class="tr">(fibula başı)</span> — proximal</li>
+  <li>Malleolus lateralis <span class="tr">(dış topuk)</span> — distal</li>
+</ul>
+
+<h3>Membrana interossea cruris <span class="tr">(Kemikler arası zar)</span></h3>
+<p>Verbindet Tibia und Fibula auf ihrer gesamten Länge <span class="tr">(tibia ve fibulayı boyunca birbirine bağlar)</span>. Muskelursprung + Kraftübertragung.</p>
+
+<h3>OSG — Oberes Sprunggelenk <span class="tr">(Üst ayak bileği eklemi)</span></h3>
+<ul>
+  <li>Articulatio talocruralis <span class="tr">(talokrural eklem)</span></li>
+  <li>Malleolengabel <span class="tr">(çatal — tibia + fibula)</span> umfasst den Talus</li>
+  <li>Bewegung: Dorsalextension <span class="tr">(dorsifleksiyon)</span> / Plantarflexion <span class="tr">(plantar fleksiyon)</span></li>
+</ul>
+
+<h3>USG — Unteres Sprunggelenk <span class="tr">(Alt ayak bileği eklemi)</span></h3>
+<ul>
+  <li>Articulatio subtalaris <span class="tr">(subtalar eklem)</span></li>
+  <li>Bewegung: Supination <span class="tr">(supinasyon — içe dönme)</span> / Pronation <span class="tr">(pronasyon — dışa dönme)</span> + Vorfußadduktion / -abduktion</li>
+</ul>
+
+<!-- ======================== WOCHE 7C ======================== -->
+<h2 id="w7c">Woche 7 — Fuß: Ligamente <span style="font-weight:300;font-size:0.8em">(Ayak bağları)</span></h2>
+
+<h3>Syndesmosebänder <span class="tr">(Syndesmoz bağları — tibia-fibula bağlantısı)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. tibiofibulare anterius <span class="tr">(ön tibiofibular bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Malleolus lateralis (Fibula) → Tibia (ventral)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stabilisiert Malleolengabel; verhindert Außenrotation der Unterschenkelknochen <span class="tr">(dış rotasyonu önler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. tibiofibulare posterius <span class="tr">(arka tibiofibular bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Fibula → Tibia (dorsal)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stabilisiert Malleolengabel; verhindert Innenrotation <span class="tr">(iç rotasyonu önler)</span></span></div>
+</div>
+
+<h3>Lateraler Bandapparat <span class="tr">(Dış yan bağlar)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. talofibulare anterius <span class="tr">(ön talofibular bağ — en sık yırtılan bağ!)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Malleolus lateralis → Collum tali</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Supination + Vorfußadduktion; stabilisiert Fibula nach dorsal</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. talofibulare posterius <span class="tr">(arka talofibular bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Malleolus lateralis → Tuberculum laterale tali</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Supination + Vorfußadduktion; stabilisiert Fibula nach ventral</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. calcaneofibulare <span class="tr">(kalkaneofibular bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Malleolus lateralis → Calcaneus</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Supination + übermäßige Dorsalextension; stabilisiert Fibula nach cranial</span></div>
+</div>
+
+<h3>Medialer Bandapparat — Lig. deltoideum <span class="tr">(İç yan bağ — delta bağı)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. deltoideum — 4 Anteile <span class="tr">(4 parça)</span></div>
+  <div class="row"><span class="label">Pars tibiotalaris ant.</span><span class="val">Malleolus medialis → Caput tali · hemmt Plantarflexion <span class="tr">(plantar fleksiyonu sınırlar)</span></span></div>
+  <div class="row"><span class="label">Pars tibiotalaris post.</span><span class="val">Malleolus medialis → Tuberculum mediale tali · hemmt Dorsalextension <span class="tr">(dorsifleksiyonu sınırlar)</span></span></div>
+  <div class="row"><span class="label">Pars tibiocalcanea</span><span class="val">Malleolus medialis → Sustentaculum tali · hemmt Pronation <span class="tr">(pronasyonu sınırlar)</span></span></div>
+  <div class="row"><span class="label">Pars tibionavicularis</span><span class="val">Malleolus medialis → Os naviculare · hemmt Pronation + verhindert Absinken des Os naviculare</span></div>
+</div>
+
+<h3>Talus-Calcaneus-Bänder <span class="tr">(Talus-Kalkaneus bağları)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. talocalcaneare laterale</div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Talus ↔ Tuberculum calcanei</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Supination; verhindert Absinken des Fersenbeins nach caudo-medial</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. talocalcaneare mediale</div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Tuberculum mediale tali ↔ Sustentaculum tali</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Hemmt Pronation; verhindert Absinken nach caudo-lateral</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. talocalcaneare interosseum <span class="tr">(kemikler arası bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Zwischen Talus und Calcaneus</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stabilisiert beide Knochen untereinander <span class="tr">(iki kemiği birbirine bağlar)</span></span></div>
+</div>
+
+<h3>Plantare Bänder <span class="tr">(Taban bağları)</span></h3>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. plantare longum <span class="tr">(uzun plantar bağ — en uzun ayak bağı)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Unterseite Calcaneus → Os cuboideum (tief) + Basen Metatarsalia II–V (oberflächig)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Stabilisation des lateralen Längsgewölbes <span class="tr">(yanal uzunlamasına taban yayını destekler)</span></span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. calcaneonaviculare plantare <span class="tr">(Pfannenband — yastık bağ)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Sustentaculum tali ↔ Os naviculare</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Mit Faserknorpel überzogen <span class="tr">(fibrokıkırdakla örtülü)</span>; bildet Pfanne für USG; hemmt Supination</span></div>
+</div>
+
+<div class="lig-block">
+  <div class="lig-name">Lig. bifurcatum <span class="tr">(çift kollu bağ)</span></div>
+  <div class="row"><span class="label">Calcaneonaviculare</span><span class="val">Calcaneus → Os naviculare · hemmt Pronation</span></div>
+  <div class="row"><span class="label">Calcaneocuboideum</span><span class="val">Calcaneus → Os cuboideum · hemmt Supination</span></div>
+</div>
+
+<!-- ======================== WOCHE 8A ======================== -->
+<h2 id="w8a">Woche 8 — Extensoren <span style="font-weight:300;font-size:0.8em">(Unterschenkel ventrolateral / Ön bacak kasları)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. tibialis anterior <span class="tr">(ön kaval kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Condylus lateralis tibiae, Facies lateralis tibiae, Caput fibulae, Membrana interossea cruris</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Os cuneiforme I + Os metatarsale I (Basis)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Dorsalextension <span class="tr">(dorsifleksiyon)</span> · USG → Supination + Vorfußadduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis profundus → Plexus sacralis</span></div>
+  <div class="note">⭐ Bildet Muskelschlinge mit M. fibularis longus → Erhalt des Längs- und Quergewölbes <span class="tr">(M. fibularis longus ile kas lastiği oluşturur → taban yayını korur)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. extensor hallucis longus <span class="tr">(uzun başparmak ekstansörü)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Mittleres Drittel der Facies medialis fibulae + Membrana interossea cruris</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Endphalanx der Großzehe</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Dorsalextension · USG → neutral (verläuft wie Achse <span class="tr">eksen gibi uzanır</span>) · Dorsalextension Großzehe</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis profundus → Plexus sacralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. extensor digitorum longus <span class="tr">(uzun parmak ekstansörü)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Condylus lateralis tibiae, Caput fibulae, Margo anterior fibulae, Membrana interossea cruris</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Dorsalaponeurose an Endphalangen der Zehen 2–5</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Dorsalextension · USG → Pronation + Vorfußabduktion · Dorsalextension Zehen 2–5</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis profundus</span></div>
+</div>
+
+<!-- ======================== WOCHE 8B ======================== -->
+<h2 id="w8b">Woche 8 — Fibulares <span style="font-weight:300;font-size:0.8em">(Wadenbeinmuskeln / Fibula kasları)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. fibularis longus <span class="tr">(uzun fibula kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Caput fibulae + proximale 2/3 des Corpus fibulae</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Os cuneiforme I + Os metatarsale I (von plantar)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Pronation + Vorfußabduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis superficialis → Plexus sacralis</span></div>
+  <div class="note">⭐ Muskelschlinge mit M. tibialis anterior → unterstützt Längs- &amp; Quergewölbe <span class="tr">(taban yayını destekler)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. fibularis brevis <span class="tr">(kısa fibula kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Distales Drittel des Corpus fibulae</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Tuberositas ossis metatarsalis V</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Pronation + Vorfußabduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis superficialis → Plexus sacralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. fibularis tertius <span class="tr">(3. fibula kası — her insanda bulunmaz)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Margo anterior der distalen Fibula</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Basis Os metatarsale V</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Dorsalextension + Pronation</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. fibularis superficialis → Plexus sacralis</span></div>
+</div>
+
+<!-- ======================== WOCHE 8C ======================== -->
+<h2 id="w8c">Woche 8 — Flexoren <span style="font-weight:300;font-size:0.8em">(Dorsaler Unterschenkel / Arka bacak kasları)</span></h2>
+
+<h3>Oberflächige Schicht <span class="tr">(Yüzeyel katman)</span></h3>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. gastrocnemius <span class="tr">(gastroknemius — baldır kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Caput mediale: Epicondylus medialis femoris · Caput laterale: Epicondylus lateralis femoris</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Tuber calcanei via Tendo calcaneus (Achillessehne)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">KG → Flexion · OSG → kräftige Plantarflexion · USG → Supination + Vorfußadduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+  <div class="note">⭐ M. triceps surae = M. gastrocnemius + M. soleus → Tendo calcaneus (stärkste Sehne des Körpers <span class="tr">vücudun en güçlü tendonu</span>)</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. soleus <span class="tr">(soleus — yassı baldır kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Facies posterior tibiae (Linea musculi solei) + Caput fibulae + Collum fibulae</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Tuber calcanei via Achillessehne</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Supination · verhindert Vorwärtskippen des Körpers <span class="tr">(vücudun öne devrilmesini önler)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+  <div class="note">⭐ Typischer Haltemuskel <span class="tr">(postür kası)</span> — vorwiegend rote Muskelfasern <span class="tr">(çoğunlukla kırmızı — yavaş kasılır, yorulmaz)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. plantaris <span class="tr">(plantaris kası — küçük, klinik önemi var)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Linea supracondylaris lateralis + Epicondylus lateralis femoris</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Medial der Achillessehne am Tuber calcanei</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">KG → Flexion · OSG → Plantarflexion (schwach)</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+  <div class="note">⭐ Muskelbauch nur wenige cm lang; wird als Sehnentransplantat bei Bandrekonstruktionen genutzt <span class="tr">(bağ tamirinde tendon grefti olarak kullanılır)</span></div>
+</div>
+
+<h3>Tiefe Schicht <span class="tr">(Derin katman)</span></h3>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. tibialis posterior <span class="tr">(arka kaval kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Proximale 2/3 der Facies posterior tibiae + Membrana interossea + angrenzende Ränder</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Os naviculare (plantar) + Os cuneiforme I (plantar)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Supination + Vorfußadduktion · unterstützt Längsgewölbe</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+  <div class="note">⭐ Stärkster Supinator; schwächster Plantarflexor <span class="tr">(en güçlü supinator; en zayıf plantar fleksör)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. flexor hallucis longus <span class="tr">(uzun başparmak fleksörü)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Distales 1/3 der Facies posterior fibulae + Membrana interossea</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Endphalanx der Großzehe (von plantar)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Supination · Flexion Großzehe · unterstützt Längsgewölbe</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+  <div class="note">⭐ Verhütet Platt-Knick-Senkfuß (Pes valgus) <span class="tr">(düz taban oluşumunu önler)</span>; Chiasma tendineum plantare mit M. flexor digitorum longus</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. flexor digitorum longus <span class="tr">(uzun parmak fleksörü)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Facies posterior tibiae</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Endphalangen der Zehen 2–5</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">OSG → Plantarflexion · USG → Supination · Flexion Zehen 2–5</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis</span></div>
+</div>
+
+<!-- ======================== WOCHE 8D ======================== -->
+<h2 id="w8d">Woche 8 — Knieregion <span style="font-weight:300;font-size:0.8em">(Diz bölgesi kasları)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. quadriceps femoris <span class="tr">(dört başlı uyluk kası — tek aktif diz ekstansörü)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">M. rectus femoris: SIAI + Labrum acetabuli · M. vastus medialis: Labium mediale Linea aspera · M. vastus lateralis: Labium laterale Linea aspera · M. vastus intermedius: Linea intertrochanterica + ventrale Femurvorderfläche</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Gemeinsame Endsehne → Lig. patellae → Tuberositas tibiae</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">KG → Extension (einziger aktiver Strecker <span class="tr">tek aktif ekstansör</span>) · HG → Flexion (nur Rectus femoris)</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. femoralis → Plexus lumbalis</span></div>
+  <div class="note">⭐ Mächtigster Muskel des Körpers <span class="tr">(vücudun en güçlü kası)</span>; M. vastus medialis → letzte 5° Hyperextension</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. sartorius <span class="tr">(terzi kası — S şeklinde uzanır)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Dicht unterhalb der SIAS</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Pes anserinus superficialis (medial der Tuberositas tibiae)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">KG → Flexion + IR · HG → Flexion + Abduktion + AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. femoralis → Plexus lumbalis</span></div>
+  <div class="note">⭐ Einziger vorderer Schenkelmuskel der beide Gelenke beugt <span class="tr">(her iki eklemi de büken tek ön uyluk kası)</span>; S-förmiger Verlauf</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. gracilis <span class="tr">(ince kasık kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Ramus inferior ossis pubis</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Pes anserinus superficialis (medial Tuberositas tibiae)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Adduktion · KG → Flexion + IR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. obturatorius → Plexus lumbalis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. popliteus <span class="tr">(popliteal kas — diz kilitlenme açıcı)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Sulcus popliteus (Condylus lateralis femoris)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Planum popliteum (Condylus medialis tibiae)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Unterschenkel → IR · löst Schlussrotation auf <span class="tr">(son rotasyonu açar)</span> · minimale Knieflexion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. tensor fasciae latae <span class="tr">(fasya gerici kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">SIAS</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Tractus iliotibialis → Condylus lateralis tibiae (ventral)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Flexion + Abduktion · spannt Fascia lata · KG → passive Extension</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. glutaeus superior → Plexus sacralis</span></div>
+</div>
+
+<h3>Ischiocrurale Gruppe <span class="tr">(Hamstring kasları — arka uyluk)</span></h3>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. semitendinosus <span class="tr">(yarı tendinöz kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Tuber ischiadicum</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Pes anserinus superficialis (dorsal, unterhalb Condylus medialis tibiae)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + Adduktion · KG → Flexion + IR · Beckenaufrichtung <span class="tr">(pelvis düzleşmesi)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis → Plexus sacralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. semimembranosus <span class="tr">(yarı membranöz kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Tuber ischiadicum</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Pes anserinus profundus; Lig. popliteum obliquum (dorsale Kapsel)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + Adduktion · KG → Flexion + IR · Beckenaufrichtung</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. tibialis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. biceps femoris <span class="tr">(iki başlı uyluk kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Caput longum: Tuber ischiadicum · Caput breve: Labium laterale Linea aspera (unteres Drittel)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Caput fibulae (gemeinsame Endsehne)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + Adduktion · KG → Flexion + AR <span class="tr">(diz bükükken bacağı dışa çevirir)</span> · Beckenaufrichtung</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Caput longum: N. tibialis · Caput breve: N. fibularis communis</span></div>
+</div>
+
+<!-- ======================== WOCHE 8E ======================== -->
+<h2 id="w8e">Woche 8 — Adduktoren <span style="font-weight:300;font-size:0.8em">(Adduktörler / İçe çekiciler)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. adductor brevis <span class="tr">(kısa adduktör)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Ramus inferior ossis pubis</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Proximales Drittel Labium mediale Linea aspera</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Adduktion + Flexion + AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. obturatorius → Plexus lumbalis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. adductor longus <span class="tr">(uzun adduktör)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Corpus ossis pubis + Ramus superior ossis pubis</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Mittleres Drittel Labium mediale Linea aspera</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Adduktion + vorwiegend Flexion im HG</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. obturatorius</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. adductor magnus <span class="tr">(büyük adduktör)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Ramus inferior ossis pubis + Ramus ossis ischii + Tuber ischiadicum</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Gesamte Labium mediale Linea aspera + Tuberculum adductorium + Epicondylus medialis femoris</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + IR + Adduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. obturatorius + N. tibialis</span></div>
+  <div class="note">⭐ Hiatus adductorius <span class="tr">(adduktör yarığı)</span> zwischen den zwei Ansätzen → N. tibialis und Gefäße ziehen hindurch</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. pectineus <span class="tr">(tarak kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Pecten ossis pubis (Eminentia iliopubica → Tuberculum pubicum)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Linea pectinea femoris (unterhalb Trochanter minor)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Flexion + Adduktion + AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">medial: N. obturatorius · lateral: N. femoralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. iliopsoas <span class="tr">(iliopsoas — en güçlü kalça fleksörü, "koşu kası")</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">M. psoas major: Körper + Querfortsätze L1–L4 + Disci · M. iliacus: Fossa iliaca · M. psoas minor: BWK12</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">M. psoas major + M. iliacus: Trochanter minor · M. psoas minor: Eminentia iliopubica</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Flexion + Adduktion + AR · ermöglicht Aufrichten aus Rückenlage <span class="tr">(sırt üstü pozisyondan kalkışı sağlar)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. femoralis → Plexus lumbalis</span></div>
+  <div class="note">⭐ Zieht durch Lacuna musculorum des Lig. inguinale <span class="tr">(kasık bağının kas boşluğundan geçer)</span>; M. psoas entspringt am BWK12 und tritt durch das Zwerchfell</div>
+</div>
+
+<!-- ======================== WOCHE 8F ======================== -->
+<h2 id="w8f">Woche 8 — Gesäßmuskulatur <span style="font-weight:300;font-size:0.8em">(Glutealgruppe / Kalça kasları)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. glutaeus maximus <span class="tr">(büyük kalça kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Außenseite Ala iliaca (dorsal Linea glutealis posterior) + Facies dorsalis ossis sacri + Lig. sacrotuberale</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Tuberositas glutea femoris + Tractus iliotibialis → Condylus lateralis tibiae</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + AR · obere Fasern: Abduktion · untere Fasern: Adduktion · KG → passive Extension via Tractus</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. glutaeus inferior → Plexus sacralis</span></div>
+  <div class="note">⭐ Stabilisierende Achse im Einbeinstand <span class="tr">(tek ayak duruşunda stabilizatör)</span>; Muskelschlinge mit M. tensor fasciae latae</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. glutaeus medius <span class="tr">(orta kalça kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Äußerer oberer Teil der Ala iliaca (zwischen Linea glutea anterior + posterior)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Trochanter major (mit überkreuzenden Fasern)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Abduktion (alle Fasern) · vordere Fasern: IR · äußere Fasern: AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. glutaeus superior → Plexus sacralis</span></div>
+  <div class="note">⭐ Verhindert positiven Trendelenburg <span class="tr">(Trendelenburg belirtisini önler — tek ayakta pelvis karşı tarafa düşmez)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. glutaeus minimus <span class="tr">(küçük kalça kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Äußerer unterer Teil der Ala iliaca (zwischen Linea glutea anterior + inferior)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Trochanter major</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Abduktion · vordere Fasern: IR · äußere Fasern: AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. glutaeus superior → Plexus sacralis</span></div>
+  <div class="note">⭐ Ebenfalls Trendelenburg-Prävention; arbeitet synergistisch mit M. glutaeus medius</div>
+</div>
+
+<!-- ======================== WOCHE 8G ======================== -->
+<h2 id="w8g">Woche 8 — Innere Hüftmuskulatur <span style="font-weight:300;font-size:0.8em">(Pelvico-trochantäre Muskulatur / Derin dış rotatörler)</span></h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. piriformis <span class="tr">(armut şeklinde kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Facies pelvina ossis sacri (lateral der Foramina sacralia pelvina 2–4)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Innenseite des Trochanter major (Spitze)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → Extension + Abduktion + AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nervenäste aus Plexus sacralis</span></div>
+  <div class="note">⭐ Teilt das Foramen ischiadicum majus in Foramen supra- + infrapiriforme <span class="tr">(büyük siyatik forameni ikiye böler)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. obturatorius internus <span class="tr">(iç obturator kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Innenseite des Hüftbeins + Membrana obturatoria</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Fossa trochanterica</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → kräftige AR + Extension + Adduktion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Plexus sacralis</span></div>
+  <div class="note">⭐ Zieht durch Foramen ischiadicum minus; biegt spitzwinklig um Knochenrand <span class="tr">(keskin açıyla döner)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. obturatorius externus <span class="tr">(dış obturator kas)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Außenseite der Membrana obturatoria + Knochenrahmen des Foramen obturatum</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Fossa trochanterica (ventral)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → AR + Extension · zentriert Caput femoris in Pfanne <span class="tr">(femur başını yuvada merkeze alır)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. obturatorius → Plexus sacralis</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. quadratus femoris <span class="tr">(dört köşe uyluk kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Tuber ischiadicum</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Crista intertrochanterica</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">HG → reine + kräftige AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Plexus sacralis (N. ischiadicus)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">Mm. gemelli — Zwillingsmuskeln <span class="tr">(ikiz kaslar)</span></div>
+  <div class="row"><span class="label">M. gemellus superior</span><span class="val">Ursprung: Spina ischiadica · Ansatz: Fossa trochanterica (mit Obturatorius int.) · Funktion: AR + Extension + Adduktion</span></div>
+  <div class="row"><span class="label">M. gemellus inferior</span><span class="val">Ursprung: Tuber ischiadicum · Ansatz: Fossa trochanterica · Funktion: AR</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Plexus sacralis</span></div>
+</div>
+
+<!-- ======================== WOCHE 8H ======================== -->
+<h2 id="w8h">Woche 8 — Bauch- &amp; Rumpfmuskulatur <span style="font-weight:300;font-size:0.8em">(Mm. abdominales)</span></h2>
+
+<p>Alle Bauchmuskeln wirken zusammen als <b>Bauchpresse</b> <span class="tr">(karın presi — defekasyon, miksiyonu, doğum sırasında ve öksürürken devreye girer)</span>. Durch doppelte Kreuzung stabilisieren sie die WS in allen Ebenen.</p>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. rectus abdominis <span class="tr">(düz karın kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Außenfläche der Rippenknorpel 5–7 + Processus xiphoideus</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Cranial des Schambeins (zwischen Tuberculum pubicum + Symphysis)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Rumpfflexion nach vorn · Beckenaufrichtung · Aufrichten aus Rückenlage · Bauchpresse · einseitig: Lateralflexion</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Segmental: Nn. intercostales 5–12</span></div>
+  <div class="note">⭐ 3–4 intersectiones tendinae (Sehnenspiegel <span class="tr">kirişli çizgiler</span>); mit ventralem Blatt der Rectusscheide verwachsen</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. obliquus externus abdominis <span class="tr">(dış eğik karın kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Außenflächen der Rippen 5–12</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Crista iliaca + Lig. inguinale (verstärkt es) + Aponeurosis thoracolumbalis</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Bauchpresse · Rumpfflexion · Rippensenkung · einseitig: Lateralflexion zur selben Seite + Rotation zur Gegenseite <span class="tr">(aynı tarafa yan eğilme + karşı tarafa rotasyon)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nn. intercostales 5–12</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. obliquus internus abdominis <span class="tr">(iç eğik karın kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Laterale Hälfte des Lig. inguinale + Crista iliaca (vordere 2/3) + Aponeurosis thoracolumbalis</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Caudaler Rand der letzten 3 Rippen + Bauchaponeurose</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Bauchpresse · Rumpfflexion · einseitig: Seitneigung + Ipsilaterale Rotation <span class="tr">(aynı tarafa hem yan eğilme hem rotasyon)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nn. intercostales 7–12</span></div>
+  <div class="note">⭐ Bildet Rectusscheide <span class="tr">(rektus kılıfı)</span>: seine Aponeurose spaltet sich in ventrales + dorsales Blatt → Linea alba entsteht <span class="tr">(beyaz çizgi oluşur)</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. transversus abdominis <span class="tr">(enine karın kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Laterales Drittel Lig. inguinale + Crista iliaca + Innenfläche der 6 caudalen Rippen + Aponeurosis lumbalis</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Bauchaponeurose</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Reine Bauchpresse <span class="tr">(saf karın presi)</span>; Stabilisation (tiefste Schicht <span class="tr">en derin katman</span>)</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nn. intercostales 5–12</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. quadratus lumborum <span class="tr">(dört köşe bel kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Crista iliaca (mittlerer + dorsaler Anteil) + Lig. iliolumbale</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Proc. transversus LWS 1–4 + 12. Rippe</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Schließt Bauchhöhle dorsal ab · Verstärkt Lendenlordose · Exspiration (senkt 12. Rippe) · einseitig: Seitneigung LWS</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Plexus lumbalis</span></div>
+</div>
+
+<!-- ======================== WOCHE 8I ======================== -->
+<h2 id="w8i">Woche 8 — Thoraxbedeckende Muskulatur &amp; Zwerchfell</h2>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. diaphragma <span class="tr">(diyafram — soluk alma kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Pars lumbalis: LWK 1–4 · Pars costalis: Innenflächen der 6 caudalen Rippen · Pars sternalis: dorsale Fläche des Proc. xiphoideus</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Centrum tendineum (Zentralsehne <span class="tr">merkezi tendon — kleeblattförmig</span>)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Inspiration durch Kuppelabflachung → Brustraumvergrößerung → Unterdruck → Sogwirkung</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. phrenicus → Plexus cervicalis</span></div>
+  <div class="note">⭐ Trennt Brust- von Bauchhöhle · Öffnungen: Aorta, V. cava inferior, Ösophagus · rechte Kuppel höher (Leber darunter) · M. psoas durchbricht es</div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">Mm. intercostales externi <span class="tr">(dış interkostal kaslar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Von hinten-oben nach vorn-unten (wie M. obliquus externus)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Inspiration → Rippenhebung → Brustraumvergrößerung</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nn. intercostales</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">Mm. intercostales interni <span class="tr">(iç interkostal kaslar)</span></div>
+  <div class="row"><span class="label">Verlauf</span><span class="val">Von hinten-unten nach vorn-oben (wie M. obliquus internus)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Exspiration → Rippensenkung → Brustraumverkleinerung</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">Nn. intercostales</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. pectoralis major <span class="tr">(büyük göğüs kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">Pars clavicularis: Clavicula (sternaler Teil) · Pars sternocostalis: Sternum + Rippenknorpel 1–5 · Pars abdominalis: Rectusscheide</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Crista tuberculi majoris humeri (überkreuzend)</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">SG → Adduktion + IR + Flexion · Arm über Horizontale: kräftige Armsenkung · bei fixiertem Arm: hebt Rippen (Inspiration)</span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. pectoralis lateralis + Nn. thoracici ventrales</span></div>
+</div>
+
+<div class="muscle-block">
+  <div class="muscle-name">M. pectoralis minor <span class="tr">(küçük göğüs kası)</span></div>
+  <div class="row"><span class="label">Ursprung</span><span class="val">2.–5. Rippe (lateral der Knorpelknochengrenze)</span></div>
+  <div class="row"><span class="label">Ansatz</span><span class="val">Processus coracoideus scapulae</span></div>
+  <div class="row"><span class="label">Funktion</span><span class="val">Zieht Scapula nach ventro-caudo-medial <span class="tr">(kürek kemiğini öne-aşağı-içe çeker)</span></span></div>
+  <div class="row"><span class="label">Innervation</span><span class="val">N. pectoralis medialis</span></div>
+</div>
+
+<!-- ======================== WOCHE 10 ======================== -->
+<h2 id="w10">Woche 10 — Thorax &amp; Rippen <span style="font-weight:300;font-size:0.8em">(Costae / Göğüs kafesi)</span></h2>
+
+<h3>Bestandteile des Thorax <span class="tr">(Göğüs kafesinin bileşenleri)</span></h3>
+<ul>
+  <li>Columna thoracis (BWS T1–T12)</li>
+  <li>12 Rippenpaare — Costae <span class="tr">(12 çift kaburga)</span></li>
+  <li>Sternum <span class="tr">(göğüs kemiği)</span></li>
+  <li>Clavicula <span class="tr">(köprücük kemiği)</span></li>
+</ul>
+
+<h3>Rippentypen <span class="tr">(Kaburga tipleri)</span></h3>
+<ul>
+  <li><b>Costa vera</b> <span class="tr">(gerçek kaburga)</span> — Rippen I–VII: direkt mit Sternum über Rippenknorpel <span class="tr">(kıkırdakla direkt sternuma bağlı)</span></li>
+  <li><b>Costae arcuatae</b> <span class="tr">(yay kaburga)</span> — Rippen VIII–X: über Knorpelspange der VII. Rippe mit Sternum verbunden <span class="tr">(7. kaburgadan kıkırdakla sternuma bağlı)</span></li>
+  <li><b>Costa libera</b> <span class="tr">(serbest / yüzen kaburga)</span> — Rippen XI–XII: kein Kontakt zum Sternum, in Muskulatur eingebettet <span class="tr">(sternumla bağlantısı yok, kasların içinde)</span></li>
+</ul>
+
+<h3>Sternum <span class="tr">(Göğüs kemiği)</span></h3>
+<ul>
+  <li><b>Manubrium sterni</b> <span class="tr">(sap — üst kısım)</span> — verbindet sich mit Clavicula + 1. Rippe</li>
+  <li><b>Corpus sterni</b> <span class="tr">(gövde — orta kısım)</span></li>
+  <li><b>Processus xiphoideus</b> <span class="tr">(kılıç çıkıntısı — alt uç)</span> — knorpelig, verknöchert im Alter</li>
+  <li>Angulus sterni (Louis-Winkel) <span class="tr">(Louis açısı)</span> — zwischen Manubrium und Corpus; auf Höhe 2. Rippe</li>
+</ul>
+
+<h3>Aufbau einer Rippe <span class="tr">(Bir kaburganın yapısı)</span></h3>
+<ul>
+  <li><b>Caput costae</b> <span class="tr">(kaburga başı)</span> — artikuliert mit Wirbelkörpern (cranial + caudal) + Discus · Bänder: Lig. intraarticulare + Lig. capitis costae radiatum</li>
+  <li><b>Collum costae</b> <span class="tr">(kaburga boynu)</span> — verbindet Caput mit Tuberculum · Lig. costotransversale osseum</li>
+  <li><b>Tuberculum costae</b> <span class="tr">(kaburga yumrusu)</span> — Gelenkfläche für Costotransversalgelenk · Lig. costotransversale laterale</li>
+  <li><b>Corpus costae</b> <span class="tr">(kaburga gövdesi)</span> — längster Teil; Angulus costae + Sulcus costae (Gefäß-Nerven-Straße <span class="tr">damar-sinir yolu</span>)</li>
+</ul>
+
+<h3>Rippenmechanik <span class="tr">(Kaburga mekaniği)</span></h3>
+<ul>
+  <li>Rippengelenke = eingeschränkte Kugelgelenke <span class="tr">(kısıtlı küre eklem)</span></li>
+  <li><b>Inspiration</b> <span class="tr">(nefes alış)</span>: kraniale Rippen → heben nach kranial; kaudale → nach lateral; BWS Extension als Voraussetzung <span class="tr">(BWS ekstansiyonu şart)</span></li>
+  <li>Intercostalraum: bei Inspiration dorsal verkleinert, ventral vergrößert <span class="tr">(arkada daralır, önde genişler)</span></li>
+  <li><b>Exspiration</b> <span class="tr">(nefes veriş)</span>: Umkehrung der Inspiration</li>
+  <li>Apertura thoracis cranialis <span class="tr">(üst göğüs açıklığı)</span> — durch 1. Rippe begrenzt</li>
+  <li>Apertura thoracis caudalis <span class="tr">(alt göğüs açıklığı)</span> — Rippen VIII–X</li>
+</ul>
+
+<hr>
+<p style="text-align:center;color:#aaa;font-size:0.85em;padding:20px 0;">Anatomie 1 · Physiotherapie Ausbildung · Vollständige Lernzusammenfassung</p>
+
+</div>
+</body>
+</html>
